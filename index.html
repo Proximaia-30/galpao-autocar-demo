@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Galpão Autocar | Seminovos na Pechincha</title>
+<meta name="description" content="Galpão Autocar — um novo conceito em automóveis. Seminovos de qualidade na Pechincha, Jacarepaguá/RJ, desde 2016.">
+<meta property="og:title" content="Galpão Autocar | Seminovos na Pechincha">
+<meta property="og:description" content="Um novo conceito em automóveis desde 2016. Consulte disponibilidade pelo WhatsApp.">
+<meta property="og:image" content="img/og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+:root{--red:#dc2626;--ink:#171717;--paper:#f5f2ee;--mut:#78716c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+.wrap{max-width:1150px;margin:0 auto;padding:0 22px}
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:40px 22px;position:relative;background:linear-gradient(180deg,#f5f2ee 60%,#ede8e1)}
+.hero .copy h1{font-size:clamp(2.6rem,7vw,5rem);line-height:.98;letter-spacing:-.01em}
+.hero .copy h1 em{color:var(--red);font-style:normal}
+.hero .copy p{font-size:clamp(1rem,2vw,1.2rem);color:var(--mut);margin:20px 0 30px;max-width:440px;line-height:1.6}
+.hero img.logo{position:absolute;top:22px;left:22px;width:96px;border:3px solid var(--ink);border-radius:10px;background:#fff}
+.hero .ph{border-radius:18px;overflow:hidden;box-shadow:14px 14px 0 var(--red);border:3px solid var(--ink)}
+.hero .ph img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transform:scale(1.12);transition:transform .15s linear}
+.cta{display:inline-flex;align-items:center;gap:10px;background:#16a34a;color:#fff;font-family:'Segoe UI',sans-serif;font-weight:700;padding:15px 30px;border-radius:8px;text-decoration:none;font-size:1.05rem;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:.15s}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.since{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-family:'Segoe UI',sans-serif;font-size:.8rem;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
+/* ESTOQUE */
+.estoque{padding:100px 0}
+.estoque h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:8px}
+.estoque .sub{font-family:'Segoe UI',sans-serif;color:var(--mut);margin-bottom:40px}
+.vitrine{display:flex;flex-direction:column;gap:34px}
+.car{display:grid;grid-template-columns:repeat(12,1fr);align-items:center;background:#fff;border:3px solid var(--ink);border-radius:16px;overflow:hidden;position:sticky;top:60px;box-shadow:10px 10px 0 rgba(23,23,23,.9)}
+.car .ph{grid-column:1/8;height:100%;min-height:340px}
+.car .ph img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.08);transition:transform .15s linear}
+.car .info{grid-column:8/13;padding:34px 30px}
+.car:nth-child(even) .ph{grid-column:6/13;order:2}
+.car:nth-child(even) .info{grid-column:1/6;order:1}
+.car .num{font-family:'Segoe UI',sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.2em;color:var(--red)}
+.car h3{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:8px 0 12px}
+.car p{color:var(--mut);font-family:'Segoe UI',sans-serif;line-height:1.6;margin-bottom:22px;font-size:.98rem}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;border:2px solid #16a34a;color:#15803d;font-family:'Segoe UI',sans-serif;font-weight:700;padding:11px 22px;border-radius:8px;text-decoration:none;transition:.15s}
+.btn-wa:hover{background:#16a34a;color:#fff}
+/* SOBRE */
+.sobre{background:var(--ink);color:#f5f2ee;padding:90px 0}
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.sobre h2{font-size:clamp(1.8rem,4.4vw,3rem);margin-bottom:16px}
+.sobre h2 em{color:var(--red);font-style:normal}
+.sobre p{color:#d6d3d1;line-height:1.7;font-family:'Segoe UI',sans-serif}
+.sobre .fatos{display:grid;gap:14px;font-family:'Segoe UI',sans-serif}
+.fato{border:1px solid #3f3f3f;border-radius:12px;padding:18px 20px}
+.fato b{color:var(--red);display:block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:6px}
+/* FOOTER */
+footer{padding:70px 0 90px;text-align:center;font-family:'Segoe UI',sans-serif;color:var(--mut)}
+footer img{width:80px;border-radius:10px;border:2px solid var(--ink);margin-bottom:14px}
+.demo-badge{display:inline-block;margin-top:22px;font-size:.85rem;color:#a8a29e;border-top:1px solid #d6d3d1;padding-top:18px}
+/* LGPD */
+#lgpd{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:8px 8px 0 rgba(23,23,23,.9);font-family:'Segoe UI',sans-serif;font-size:.9rem;transform:translateY(140%);transition:transform .5s}
+#lgpd.show{transform:translateY(0)}
+#lgpd button{background:var(--red);color:#fff;border:0;font-weight:800;padding:10px 22px;border-radius:8px;cursor:pointer;font-family:'Segoe UI',sans-serif}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:110px}.car .ph,.car .info,.car:nth-child(even) .ph,.car:nth-child(even) .info{grid-column:1/13;order:initial}.car .ph{min-height:220px}.car{position:relative;top:0}.sobre .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="img/logo.webp" alt="Logo Galpão Autocar">
+  <div class="copy">
+    <h1>UM NOVO<br>CONCEITO EM<br><em>AUTOMÓVEIS</em></h1>
+    <p>Seminovos de qualidade, com procedência e garantia. Na Pechincha, Jacarepaguá — desde 2016.</p>
+    <a class="cta" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Galp%C3%A3o%20Autocar%20e%20quero%20saber%20mais%20sobre%20os%20carros%20dispon%C3%ADveis." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+  <div class="ph"><img id="heroImg" src="img/hero-fox.webp" alt="Volkswagen Fox preto no Galpão Autocar"></div>
+  <div class="since">Galpão Autocar · desde 2016</div>
+</header>
+
+<section class="estoque"><div class="wrap">
+  <h2>Estoque selecionado</h2>
+  <p class="sub">Todos os carros passam por conferência de qualidade. Consulte disponibilidade e agende sua visita.</p>
+  <div class="vitrine">
+
+    <article class="car"><div class="ph"><img src="img/car-fox.webp" alt="Volkswagen Fox preto"></div>
+      <div class="info"><span class="num">01 — HATCH COMPACTO</span><h3>Volkswagen Fox</h3>
+      <p>O hatch compacto que nunca sai de moda: econômico, fácil de manter e com visual esportivo nessa cor preta.</p>
+      <a class="btn-wa" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Volkswagen%20Fox%20preto.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Consultar disponibilidade</a></div></article>
+
+    <article class="car"><div class="ph"><img src="img/car-siena.webp" alt="Fiat Siena cinza"></div>
+      <div class="info"><span class="num">02 — SEDÃ FAMILIAR</span><h3>Fiat Siena</h3>
+      <p>Porta-malas grande, mecânica robusta e manutenção barata. O sedã de família certo para o dia a dia.</p>
+      <a class="btn-wa" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Fiat%20Siena%20cinza.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Consultar disponibilidade</a></div></article>
+
+    <article class="car"><div class="ph"><img src="img/car-unoway.webp" alt="Fiat Uno Way vermelho"></div>
+      <div class="info"><span class="num">03 — AVENTUREIRO</span><h3>Fiat Uno Way</h3>
+      <p>O Uno com pegada aventureira: suspenso, versátil e econômico, num vermelho que chama atenção.</p>
+      <a class="btn-wa" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Fiat%20Uno%20Way%20vermelho.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Consultar disponibilidade</a></div></article>
+
+    <article class="car"><div class="ph"><img src="img/car-mobi.webp" alt="Fiat Mobi preto"></div>
+      <div class="info"><span class="num">04 — URBANO</span><h3>Fiat Mobi</h3>
+      <p>Compacto na medida da cidade: ágil no trânsito, econômico no bolso e fácil de estacionar em qualquer vaga.</p>
+      <a class="btn-wa" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Fiat%20Mobi%20preto.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Consultar disponibilidade</a></div></article>
+
+    <article class="car"><div class="ph"><img src="img/car-palio.webp" alt="Fiat Palio prata"></div>
+      <div class="info"><span class="num">05 — CLÁSSICO</span><h3>Fiat Palio</h3>
+      <p>Um clássico das ruas brasileiras: resistente, confortável e com peças em todo lugar. Unidade prata.</p>
+      <a class="btn-wa" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Fiat%20Palio%20prata.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Consultar disponibilidade</a></div></article>
+
+    <article class="car"><div class="ph"><img src="img/car-kasedan.webp" alt="Ford Ka+ Sedan cinza"></div>
+      <div class="info"><span class="num">06 — SEDÃ COMPACTO</span><h3>Ford Ka+ Sedan</h3>
+      <p>Design moderno, bom espaço interno e porta-malas de sedã grande. Ótima opção de primeiro sedã.</p>
+      <a class="btn-wa" href="https://wa.me/5521997325016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Ford%20Ka%2B%20Sedan%20cinza.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Consultar disponibilidade</a></div></article>
+
+  </div>
+</div></section>
+
+<section class="sobre"><div class="wrap">
+  <div>
+    <h2>GALPÃO <em>AUTOCAR</em></h2>
+    <p>Desde 2016 na Pechincha, trabalhamos com um estoque enxuto e selecionado: cada carro é escolhido a dedo e conferido antes de chegar ao galpão. Atendimento direto com o dono, sem enrolação.</p>
+  </div>
+  <div class="fatos">
+    <div class="fato"><b>Localização</b>Pechincha — Jacarepaguá, Rio de Janeiro/RJ</div>
+    <div class="fato"><b>Desde 2016</b>Anos de mercado e clientes de confiança</div>
+    <div class="fato"><b>WhatsApp</b>(21) 99732-5016 — atendimento direto</div>
+    <div class="fato"><b>Conceito</b>Seminovos com procedência e transparência</div>
+  </div>
+</div></section>
+
+<footer>
+  <img src="img/logo.webp" alt="Galpão Autocar">
+  <div>© Galpão Autocar — Pechincha, Rio de Janeiro/RJ</div>
+  <div class="demo-badge">Demo feita pela Próxima IA</div>
+</footer>
+
+<div id="lgpd"><span>Este site usa apenas cookies essenciais para funcionar. Ao continuar, você concorda conforme a LGPD (Lei 13.709/2018).</span><button onclick="aceitar()">Entendi</button></div>
+
+<script>
+const hero=document.getElementById('heroImg');
+addEventListener('scroll',()=>{const y=scrollY;hero.style.transform=`scale(${1.12+Math.min(.18,y/4000)}) translateY(${Math.min(40,y*.04)}px)`;},{passive:true});
+document.querySelectorAll('.car .ph img').forEach(img=>{
+ new IntersectionObserver(e=>{if(e[0].isIntersecting){img.style.transform='scale(1)'}else{img.style.transform='scale(1.08)'}},{threshold:.4}).observe(img)});
+function aceitar(){document.getElementById('lgpd').classList.remove('show');localStorage.setItem('lgpd-ok','1')}
+if(!localStorage.getItem('lgpd-ok'))setTimeout(()=>document.getElementById('lgpd').classList.add('show'),1200);
+</script>
+</body>
+</html>
