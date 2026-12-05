@@ -35,18 +35,18 @@ em{font-style:normal;color:var(--a)}
 #pre .stripes{position:absolute;inset:-40%;background:repeating-linear-gradient(115deg,transparent 0 90px,#dc2626 90px 130px);opacity:0;transform:translateX(-30%)}
 #pre.go .stripes{animation:sweep 1s cubic-bezier(.7,0,.3,1) forwards}
 @keyframes sweep{0%{opacity:0;transform:translateX(-30%)}20%{opacity:.9}100%{opacity:0;transform:translateX(30%)}}
-#pre img{width:min(300px,64vw);border:3px solid #171717;border-radius:10px;background:#fff;animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
-@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+#pre img{width:min(300px,64vw);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{opacity:0}to{opacity:1}}
 #pre.done{opacity:0;pointer-events:none}
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;background:#f5f2eed9;backdrop-filter:blur(10px);border-bottom:2px solid var(--a)}
-header .lg img{height:44px;width:auto;border:3px solid #171717;border-radius:10px;background:#fff;}
+header .lg img{height:44px;width:auto;}
 header .btn{padding:9px 18px;font-size:14px}
 /* hero */
 .hero{min-height:100svh;position:relative;display:grid;align-content:center;justify-items:center;text-align:center;padding:110px 5vw 60px;overflow:hidden}
 .hero .bgx{position:absolute;inset:-20%;background:repeating-linear-gradient(115deg,transparent 0 110px,#dc262612 110px 150px);will-change:transform}
 .hero .glow{position:absolute;width:70vmin;height:70vmin;border-radius:50%;background:radial-gradient(circle,#dc262622,#0000 70%);top:52%;left:50%;transform:translate(-50%,-50%);filter:blur(10px)}
-.hero .lg2{position:relative;width:min(340px,58vw);border:3px solid #171717;border-radius:10px;background:#fff;}
+.hero .lg2{position:relative;width:min(340px,58vw);}
 .hero h1{position:relative;margin-top:26px;font-size:clamp(30px,6vw,64px);line-height:1.04;}
 .hero p.sub{position:relative;margin-top:14px;max-width:52ch;color:var(--mu);font-size:clamp(14px,1.6vw,17px)}
 .hero .cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:2px;color:var(--a);text-transform:uppercase;animation:cue 1.6s ease-in-out infinite;font-family:var(--bfont)}
@@ -113,10 +113,13 @@ figcaption{margin-top:10px;font-size:.85rem;color:var(--mu)}
 .rib b{font-weight:900}
 @keyframes mq{to{transform:translateX(-50%)}}
 footer{background:#dc2626;color:#ffffff;padding:50px 4vw 130px;text-align:center}
-footer .logo img{height:56px;width:auto;margin:0 auto;border:3px solid #171717;border-radius:10px;background:#fff;}
+footer .logo img{height:56px;width:auto;margin:0 auto;}
 footer .soc{display:flex;gap:14px;justify-content:center;margin:18px 0}
 footer .soc a{width:44px;height:44px;border-radius:50%;background:#171717;display:grid;place-items:center}
 footer .soc svg{width:22px;height:22px;fill:#dc2626}
+footer .soc a.ig{width:auto;height:auto;padding:11px 18px;border-radius:999px;background:linear-gradient(45deg,#f09433,#dc2743 55%,#bc1888);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center}footer .soc a.ig svg{fill:none;width:20px;height:20px}
+.more{padding:80px 5vw;background:#0f0f0f}.mw{max-width:1100px;margin:auto}.mk{display:block;color:var(--a);font-weight:800;letter-spacing:3px;font-size:12px;text-transform:uppercase;margin-bottom:10px}.more h2{font-size:clamp(26px,5vw,48px);text-transform:uppercase;line-height:1.05}.more h2 em{font-style:normal;color:var(--a)}.ml{color:#bbb;margin:10px 0 24px}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.mc{display:block;background:#1b1b1b;border:1px solid #333;border-radius:18px;padding:22px;color:#fff;text-decoration:none}.mc b{display:block;font-size:19px;margin-bottom:6px}.mc span{display:block;color:#bbb;font-size:15px;line-height:1.5}.mc i{display:inline-block;margin-top:14px;font-style:normal;font-weight:800;color:#fff;background:var(--a);border-radius:999px;padding:9px 18px}.mn{display:block;color:#888;margin-top:14px;font-size:13px}
 footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;font-size:12px;opacity:.85}
 .wa-fab{position:fixed;right:18px;bottom:18px;z-index:80;width:56px;height:56px;border-radius:50%;background:var(--a);display:grid;place-items:center;box-shadow:0 10px 26px #000a}
 .wa-fab svg{width:28px;height:28px;fill:var(--onacc)}
@@ -143,9 +146,9 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 </style>
 </head>
 <body>
-<div id="pre"><div class="stripes"></div><img src="img/logo.webp" alt="Galpão Autocar"></div>
+<div id="pre"><div class="stripes"></div><img src="img/logo.svg" alt="Galpão Autocar"></div>
 <header>
- <a class="lg" href="#topo" aria-label="Galpão Autocar"><img src="img/logo.webp" alt="Galpão Autocar"></a>
+ <a class="lg" href="#topo" aria-label="Galpão Autocar"><img src="img/logo.svg" alt="Galpão Autocar"></a>
  <a class="btn" href="https://wa.me/5521997325016?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Galp%C3%A3o%20Autocar%20e%20quero%20saber%20mais%20sobre%20os%20carros%20dispon%C3%ADveis." target="_blank" rel="noopener">WhatsApp</a>
 </header>
 
@@ -153,7 +156,7 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 <section class="hero">
  <div class="bgx" aria-hidden="true"></div>
  <div class="glow" aria-hidden="true"></div>
- <img class="lg2" src="img/logo.webp" alt="Galpão Autocar">
+ <img class="lg2" src="img/logo.svg" alt="Galpão Autocar">
  <h1>Um novo conceito em <em>automóveis</em></h1>
  <p class="sub">Seminovos de qualidade, com procedência e garantia. Na Pechincha, Jacarepaguá — desde 2016.</p>
  <div class="veh" id="heroveh"><img src="img/ride-frame.webp" alt="Volkswagen Fox Seleção 2014 preto" width="1448" height="1086" fetchpriority="high"><span class="tag">imagem ilustrativa</span></div>
@@ -189,6 +192,11 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 
 
 
+<section class="more" id="mais"><div class="mw"><span class="mk">Fale com a loja</span><h2>Seminovos de <em>qualidade</em></h2><p class="ml">O Galpão Autocar fica no Pechincha, em Jacarepaguá, e mostra o estoque no Instagram.</p><div class="mg">
+<a class="mc" href="https://www.instagram.com/galpaoautocar/" target="_blank" rel="noopener"><b>Instagram da loja</b><span>@galpaoautocar, com os seminovos disponíveis.</span><i>Abrir</i></a>
+<a class="mc" href="https://wa.me/5521997325016?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Galp%C3%A3o%20Autocar." target="_blank" rel="noopener"><b>WhatsApp</b><span>Atendimento direto com a loja.</span><i>Chamar</i></a>
+<a class="mc" href="https://www.google.com/maps/search/?api=1&query=Pechincha+Jacarepagu%C3%A1+Rio+de+Janeiro" target="_blank" rel="noopener"><b>Onde fica</b><span>Pechincha, Jacarepaguá, Rio de Janeiro.</span><i>Ver no mapa</i></a></div><small class="mn">O botão do mapa abre uma busca pelo bairro informado pela loja.</small></div></section>
+
 <section class="loja" id="loja">
  <div class="big">2016</div>
  <h2>um novo conceito em <em>automóveis</em></h2>
@@ -200,12 +208,12 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 </main>
 
 <footer>
- <div class="logo"><img src="img/logo.webp" alt="Galpão Autocar"></div>
+ <div class="logo"><img src="img/logo.svg" alt="Galpão Autocar"></div>
  <div class="soc">
   <a href="https://wa.me/5521997325016?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Galp%C3%A3o%20Autocar%20e%20quero%20saber%20mais%20sobre%20os%20carros%20dispon%C3%ADveis." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-3.7-.9-3.1-1.3-5.1-4.6-5.3-4.8-.2-.2-1.3-1.7-1.3-3.2 0-1.5.8-2.3 1.1-2.6.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.3.1 1.7.8 2 .9.3.2.5.2.6.3.1.2.1.8-.1 1.5z"/></svg></a>
-  
+  <a class="ig" href="https://www.instagram.com/galpaoautocar/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#fff" stroke="none"/></svg>Instagram</a>
  </div>
- <small>Galpão Autocar — Pechincha, Jacarepaguá, Rio de Janeiro/RJ. Demo feita pela Próxima IA. Imagens de estúdio geradas por IA, ilustrativas. Esta página é uma demonstração, não coleta dados e usa apenas cookies essenciais, conforme a LGPD.</small>
+ <small>Galpão Autocar — Pechincha, Jacarepaguá, Rio de Janeiro/RJ. Demo feita pela Próxima IA. Imagens de estúdio ilustrativas. Esta página é uma demonstração, não coleta dados e usa apenas cookies essenciais, conforme a LGPD.</small>
 </footer>
 
 <a class="wa-fab" href="https://wa.me/5521997325016?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Galp%C3%A3o%20Autocar%20e%20quero%20saber%20mais%20sobre%20os%20carros%20dispon%C3%ADveis." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-3.7-.9-3.1-1.3-5.1-4.6-5.3-4.8-.2-.2-1.3-1.7-1.3-3.2 0-1.5.8-2.3 1.1-2.6.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.3.1 1.7.8 2 .9.3.2.5.2.6.3.1.2.1.8-.1 1.5z"/></svg></a>
